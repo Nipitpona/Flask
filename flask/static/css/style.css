@@ -1,0 +1,32 @@
+h1 {
+  background: grey;
+  padding: 20px;
+}
+
+.news-items {
+  margin: 10px 0;
+}
+
+#news_item_2 {
+  background: green;
+  font-size: 20px;
+}
+
+#news_item_2 a {
+  color: white;
+}
+
+#main_news_list .news-items {
+  border: 1px solid gray;
+  padding: 5px;
+}
+
+.highlight {
+  color: red;
+}
+
+.news-items .highlight {
+  font-size: 24px;       
+  background-color: yellow;
+  font-weight: bold;
+}
